@@ -1,0 +1,55 @@
+html, body {
+    margin: 0;
+    height: 100%;
+}
+header {
+    background: linear-gradient(135deg, #280872, #5534c8); /* ← Perubahan 1 */
+    color: #fff;
+    padding: 18px 28px;                                    
+    font-size: 20px;
+    letter-spacing: 0.03em;                                
+}
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+aside {
+    width: 220px;
+    flex-shrink: 0;
+    background: #1a1a2e;                                  
+    box-shadow: 4px 0 12px rgba(0,0,0,0.25);              
+}
+section.main {
+    flex: 1;
+    background: #fff;
+    min-height: 100px;
+    padding: 15px 20px;
+}
+footer {
+    background: #ccc;
+    color: #555;
+    padding: 20px;
+    text-align: center;
+}
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+}
+.menu {
+    padding: 0;
+}
+.menu li {
+    border-bottom: 1px dotted #444;
+}
+.menu a {
+    display: block;
+    padding: 16px 24px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s ease, padding-left 0.2s ease; /* ← Perubahan 3 */
+}
+.menu a:hover {
+    background: rgba(255,255,255,0.08);                    /* ← hover lebih halus */
+    padding-left: 32px;                                    /* ← efek geser ke kanan */
+}
